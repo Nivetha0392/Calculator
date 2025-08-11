@@ -1,0 +1,41 @@
+  .btn2{
+            color: black;
+            background-color: bisque;
+            padding: 5px;
+            border-radius: 5px;
+            
+        }
+        #box{
+            display: grid;
+            grid-template-columns: 1fr;
+            background-color: rgb(166, 255, 0);
+            justify-items: center;
+            border-radius: 20px;
+            border: 2px solid rgb(1, 63, 1);
+        }
+
+        #ip1,#ip2{
+            color:black;
+            background-color: white;
+            padding: 10px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            border: 2px solid yellow;
+            margin-top: 20px;
+        }
+
+        #res{
+            background-color: darkmagenta;
+            color: yellow;
+            padding: 10px;
+            border-radius: 10px;
+            margin: 10px;
+        }
+
+        #hh{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        body{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
